@@ -1,0 +1,4 @@
+partition,calendar_days,low_coverage_target_days,warmup_valid_target_days,retained_labeled_days
+train,865,5,27,833
+validation,288,7,0,281
+test,289,13,0,276

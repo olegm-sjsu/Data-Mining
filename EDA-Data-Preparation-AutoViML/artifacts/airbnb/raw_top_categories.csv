@@ -1,0 +1,49 @@
+column,value,count
+name,Hillside Hotel,18
+name,Home away from home,17
+name,<missing>,16
+name,New york Multi-unit building,16
+name,Brooklyn Apartment,12
+name,Private Room,11
+name,Loft Suite @ The Box House Hotel,11
+name,Private room,10
+name,Artsy Private BR in Fort Greene Cumberland,10
+name,Beautiful Brooklyn Brownstone,8
+host_name,Michael,417
+host_name,David,403
+host_name,Sonder (NYC),327
+host_name,John,294
+host_name,Alex,279
+host_name,Blueground,232
+host_name,Sarah,227
+host_name,Daniel,226
+host_name,Jessica,205
+host_name,Maria,204
+neighbourhood_group,Manhattan,21661
+neighbourhood_group,Brooklyn,20104
+neighbourhood_group,Queens,5666
+neighbourhood_group,Bronx,1091
+neighbourhood_group,Staten Island,373
+neighbourhood,Williamsburg,3920
+neighbourhood,Bedford-Stuyvesant,3714
+neighbourhood,Harlem,2658
+neighbourhood,Bushwick,2465
+neighbourhood,Upper West Side,1971
+neighbourhood,Hell's Kitchen,1958
+neighbourhood,East Village,1853
+neighbourhood,Upper East Side,1798
+neighbourhood,Crown Heights,1564
+neighbourhood,Midtown,1545
+room_type,Entire home/apt,25409
+room_type,Private room,22326
+room_type,Shared room,1160
+last_review,<missing>,10052
+last_review,2019-06-23,1413
+last_review,2019-07-01,1359
+last_review,2019-06-30,1341
+last_review,2019-06-24,875
+last_review,2019-07-07,718
+last_review,2019-07-02,658
+last_review,2019-06-22,655
+last_review,2019-06-16,601
+last_review,2019-07-05,580

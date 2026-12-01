@@ -1,0 +1,9 @@
+{
+  "autoviml": "0.2.2",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "scipy": "1.11.4",
+  "scikit-learn": "1.5.2",
+  "ipython": "8.31.0",
+  "xgboost": "1.6.2"
+}

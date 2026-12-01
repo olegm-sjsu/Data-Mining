@@ -1,0 +1,10 @@
+column,dtype,missing_n,missing_pct,unique_n
+Date,object,0,0.0,1442
+Time,object,0,0.0,1440
+Global_active_power,float64,25979,1.2518437457686005,4186
+Global_reactive_power,float64,25979,1.2518437457686005,532
+Voltage,float64,25979,1.2518437457686005,2837
+Global_intensity,float64,25979,1.2518437457686005,221
+Sub_metering_1,float64,25979,1.2518437457686005,88
+Sub_metering_2,float64,25979,1.2518437457686005,81
+Sub_metering_3,float64,25979,1.2518437457686005,32

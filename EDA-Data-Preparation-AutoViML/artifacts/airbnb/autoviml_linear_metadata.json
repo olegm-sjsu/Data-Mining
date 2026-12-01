@@ -1,0 +1,37 @@
+{
+  "family": "linear",
+  "estimator": "LinearSVR",
+  "features": [
+    "room_type_Entire home/apt",
+    "neighbourhood_group_Manhattan",
+    "neighbourhood_Midtown",
+    "availability_365",
+    "neighbourhood_group_Brooklyn",
+    "longitude",
+    "room_type_Private room",
+    "neighbourhood_Bedford-Stuyvesant",
+    "latitude",
+    "room_type_Shared room",
+    "neighbourhood_group_Queens",
+    "has_reviews",
+    "days_since_review",
+    "log_calculated_host_listings_count",
+    "number_of_reviews",
+    "neighbourhood_Bushwick",
+    "neighbourhood_Financial District"
+  ],
+  "parameters": {
+    "C": 82.80425662068114,
+    "dual": "auto",
+    "epsilon": 0.2215773717295777,
+    "fit_intercept": true,
+    "intercept_scaling": 1.0,
+    "loss": "epsilon_insensitive",
+    "max_iter": 4000,
+    "random_state": 99,
+    "tol": 0.001,
+    "verbose": 0
+  },
+  "elapsed_seconds": 35.57706187499571,
+  "prediction_parity_verified": true
+}

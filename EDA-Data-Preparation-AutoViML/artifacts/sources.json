@@ -1,0 +1,15 @@
+{
+  "airbnb": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/dgomonov/new-york-city-airbnb-open-data",
+    "page": "https://www.kaggle.com/datasets/dgomonov/new-york-city-airbnb-open-data",
+    "sha256": "b81bc9808ceaad9a95c8d05501f2a62dcc7d576d412489abc651edd5fa8945ee",
+    "member": "AB_NYC_2019.csv"
+  },
+  "power": {
+    "url": "https://archive.ics.uci.edu/static/public/235/individual+household+electric+power+consumption.zip",
+    "page": "https://www.kaggle.com/datasets/uciml/electric-power-consumption-data-set",
+    "original": "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption",
+    "sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+    "member": "household_power_consumption.txt"
+  }
+}

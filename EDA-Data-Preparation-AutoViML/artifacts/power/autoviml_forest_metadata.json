@@ -1,0 +1,41 @@
+{
+  "family": "forest",
+  "estimator": "RandomForestRegressor",
+  "features": [
+    "cluster_1",
+    "power_lag_1",
+    "year_cos",
+    "power_lag_7",
+    "power_std_28",
+    "power_lag_3",
+    "power_max_7",
+    "power_lag_14",
+    "Global_reactive_power_lag_1",
+    "power_min_28",
+    "power_lag_2",
+    "Voltage_lag_1",
+    "cluster_0"
+  ],
+  "parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_depth": 7,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 10,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 120,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 99,
+    "verbose": 0,
+    "warm_start": true
+  },
+  "elapsed_seconds": 25.311056791993906,
+  "prediction_parity_verified": true
+}

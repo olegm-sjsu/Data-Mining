@@ -1,0 +1,32 @@
+{
+  "encoded_features": 48,
+  "dropped_constants": [],
+  "selected_features": [
+    "room_type_Entire home/apt",
+    "room_type_Private room",
+    "longitude",
+    "calculated_host_listings_count",
+    "log_calculated_host_listings_count",
+    "latitude",
+    "neighbourhood_group_Manhattan",
+    "log_minimum_nights",
+    "minimum_nights",
+    "availability_365",
+    "neighbourhood_group_Brooklyn",
+    "neighbourhood_Bushwick",
+    "reviews_per_month",
+    "days_since_review",
+    "neighbourhood_Midtown",
+    "name_length",
+    "log_number_of_reviews",
+    "room_type_Shared room",
+    "neighbourhood_group_Queens",
+    "has_reviews",
+    "number_of_reviews",
+    "neighbourhood_Financial District",
+    "neighbourhood_Bedford-Stuyvesant",
+    "cluster_1"
+  ],
+  "chosen_k": 2,
+  "fit_partition": "train only"
+}

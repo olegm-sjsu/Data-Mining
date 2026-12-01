@@ -1,0 +1,7 @@
+.venv/
+data/
+__pycache__/
+.ipynb_checkpoints/
+artifacts/*/autoviml_work/
+artifacts/*/models/
+*.log

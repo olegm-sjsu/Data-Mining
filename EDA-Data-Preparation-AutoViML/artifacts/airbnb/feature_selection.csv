@@ -1,0 +1,51 @@
+feature,mutual_information
+room_type_Entire home/apt,0.2806020422008748
+room_type_Private room,0.2373015818706219
+longitude,0.13089178203266005
+calculated_host_listings_count,0.1106921756253696
+log_calculated_host_listings_count,0.09978391055016544
+latitude,0.0988870305274423
+neighbourhood_group_Manhattan,0.07273265798853434
+log_minimum_nights,0.05072111425058079
+minimum_nights,0.04135069037546879
+availability_365,0.03821250038540569
+neighbourhood_group_Brooklyn,0.03369049450928596
+neighbourhood_Bushwick,0.03242677607419342
+reviews_per_month,0.029234428194241602
+days_since_review,0.024600332031122996
+neighbourhood_Midtown,0.024581426564475484
+name_length,0.02284699824179448
+log_number_of_reviews,0.022386508360342283
+room_type_Shared room,0.02231235011788324
+neighbourhood_group_Queens,0.022228869326555767
+has_reviews,0.017714777314096875
+number_of_reviews,0.015560112053413455
+neighbourhood_Financial District,0.01283929111495441
+neighbourhood_Bedford-Stuyvesant,0.012199687832608053
+cluster_1,0.010944219201977745
+neighbourhood_Upper East Side,0.009660037583416603
+neighbourhood_infrequent_sklearn,0.008783372951530977
+neighbourhood_group_Bronx,0.008730845067692616
+neighbourhood_Lower East Side,0.008637934261694458
+neighbourhood_Hell's Kitchen,0.007036537152713462
+name_words,0.006978813449301846
+neighbourhood_Washington Heights,0.006718453459337637
+neighbourhood_West Village,0.006654374139717145
+neighbourhood_East Harlem,0.0049279782461681965
+neighbourhood_Chelsea,0.002749967067451342
+cluster_0,0.0022381112569509476
+neighbourhood_Flatbush,0.0015945669781389782
+neighbourhood_Prospect-Lefferts Gardens,0.00029779116273687123
+neighbourhood_Upper West Side,0.0
+neighbourhood_Williamsburg,0.0
+neighbourhood_Crown Heights,0.0
+neighbourhood_Long Island City,0.0
+neighbourhood_Clinton Hill,0.0
+neighbourhood_Harlem,0.0
+neighbourhood_Astoria,0.0
+neighbourhood_group_infrequent_sklearn,0.0
+missingindicator_days_since_review,0.0
+neighbourhood_Greenpoint,0.0
+name_missing,0.0
+neighbourhood_Fort Greene,0.0
+neighbourhood_East Village,0.0

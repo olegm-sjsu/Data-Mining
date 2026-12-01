@@ -1,0 +1,19 @@
+{
+  "raw_rows": 2075259,
+  "unparseable_timestamps": 0,
+  "duplicate_timestamps": 0,
+  "absent_minute_timestamps": 0,
+  "missing_active_power_minutes": 25979,
+  "invalid_physical_values": {
+    "Global_active_power": 0,
+    "Global_reactive_power": 0,
+    "Voltage": 0,
+    "Global_intensity": 0,
+    "Sub_metering_1": 0,
+    "Sub_metering_2": 0,
+    "Sub_metering_3": 0
+  },
+  "validation_start": "2009-04-29",
+  "test_start": "2010-02-11",
+  "aggregation": "daily arithmetic mean of observed minute-average kW"
+}

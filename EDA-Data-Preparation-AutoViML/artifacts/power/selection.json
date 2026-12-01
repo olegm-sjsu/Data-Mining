@@ -1,0 +1,6 @@
+{
+  "winning_autoviml_family": "forest",
+  "selection_metric": "external_validation_MAE",
+  "all_candidates_best": "AutoViML_forest",
+  "test_used_for_selection": false
+}

@@ -1,0 +1,8 @@
+column,dtype,missing_n,missing_pct,unique_n
+Global_active_power,float64,1,0.11560693641618498,864
+Global_reactive_power,float64,1,0.11560693641618498,857
+Voltage,float64,1,0.11560693641618498,864
+Global_intensity,float64,1,0.11560693641618498,851
+Sub_metering_1,float64,1,0.11560693641618498,593
+Sub_metering_2,float64,1,0.11560693641618498,687
+Sub_metering_3,float64,1,0.11560693641618498,840

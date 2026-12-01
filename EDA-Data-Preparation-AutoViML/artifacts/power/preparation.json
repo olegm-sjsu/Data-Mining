@@ -1,0 +1,32 @@
+{
+  "encoded_features": 27,
+  "dropped_constants": [],
+  "selected_features": [
+    "power_lag_1",
+    "Global_intensity_lag_1",
+    "power_min_7",
+    "power_mean_7",
+    "year_cos",
+    "power_max_28",
+    "power_max_7",
+    "power_lag_7",
+    "power_min_28",
+    "power_mean_28",
+    "Sub_metering_3_lag_1",
+    "power_lag_2",
+    "power_lag_3",
+    "cluster_1",
+    "cluster_0",
+    "power_lag_14",
+    "year_sin",
+    "power_lag_28",
+    "Sub_metering_2_lag_1",
+    "Sub_metering_1_lag_1",
+    "power_std_7",
+    "Global_reactive_power_lag_1",
+    "power_std_28",
+    "Voltage_lag_1"
+  ],
+  "chosen_k": 2,
+  "fit_partition": "train only"
+}

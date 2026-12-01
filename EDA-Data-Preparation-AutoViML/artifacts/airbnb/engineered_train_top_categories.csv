@@ -1,0 +1,19 @@
+column,value,count
+neighbourhood_group,Manhattan,2728
+neighbourhood_group,Brooklyn,2423
+neighbourhood_group,Queens,673
+neighbourhood_group,Bronx,133
+neighbourhood_group,Staten Island,43
+neighbourhood,Williamsburg,470
+neighbourhood,Bedford-Stuyvesant,430
+neighbourhood,Harlem,351
+neighbourhood,Bushwick,313
+neighbourhood,Upper East Side,234
+neighbourhood,Upper West Side,233
+neighbourhood,East Village,228
+neighbourhood,Hell's Kitchen,226
+neighbourhood,Midtown,214
+neighbourhood,Crown Heights,212
+room_type,Entire home/apt,3115
+room_type,Private room,2741
+room_type,Shared room,144

@@ -1,0 +1,6 @@
+{
+  "winning_autoviml_family": "xgboost",
+  "selection_metric": "external_validation_MAE",
+  "all_candidates_best": "HGB_keep_anomalies",
+  "test_used_for_selection": false
+}

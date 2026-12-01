@@ -1,0 +1,16 @@
+neighbourhood_group,room_type,n,MAE,median_price
+Bronx,Entire home/apt,87,64.50228741525234,109.0
+Bronx,Private room,154,24.49840057670296,55.0
+Bronx,Shared room,6,29.225666681925457,53.0
+Brooklyn,Entire home/apt,1953,66.80912803419419,147.0
+Brooklyn,Private room,2032,28.913314678537564,62.0
+Brooklyn,Shared room,73,24.453855723550873,35.0
+Manhattan,Entire home/apt,2552,95.1469377111118,190.0
+Manhattan,Private room,1463,50.245371184280614,90.0
+Manhattan,Shared room,88,49.81628201224587,68.5
+Queens,Entire home/apt,427,60.22137494053718,125.0
+Queens,Private room,628,41.175477659626374,60.0
+Queens,Shared room,62,52.17545404741841,35.0
+Staten Island,Entire home/apt,35,65.67859627859933,109.0
+Staten Island,Private room,37,22.351283305400127,50.0
+Staten Island,Shared room,1,27.8984375,13.0

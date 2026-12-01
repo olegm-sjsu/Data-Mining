@@ -1,0 +1,10 @@
+{
+  "past_only_mutation_check": "passed",
+  "probe_day": "2009-09-20",
+  "lag_identity_checks": [
+    1,
+    7,
+    28
+  ],
+  "target_imputed": false
+}

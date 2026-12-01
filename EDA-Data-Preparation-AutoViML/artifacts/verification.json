@@ -1,0 +1,21 @@
+{
+  "airbnb": {
+    "executed_code_cells": 15,
+    "embedded_figures": 8,
+    "actual_AutoViML_models": 3,
+    "prediction_parity_checks": 3,
+    "test_metrics_recomputed": true,
+    "validation_only_selection": true,
+    "validation_test_anomalies_removed": 0,
+    "raw_host_disjointness_rechecked": true
+  },
+  "power": {
+    "executed_code_cells": 18,
+    "embedded_figures": 9,
+    "actual_AutoViML_models": 3,
+    "prediction_parity_checks": 3,
+    "test_metrics_recomputed": true,
+    "validation_only_selection": true,
+    "validation_test_anomalies_removed": 0
+  }
+}

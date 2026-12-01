@@ -1,0 +1,33 @@
+{
+  "family": "linear",
+  "estimator": "LinearSVR",
+  "features": [
+    "cluster_1",
+    "power_lag_1",
+    "year_cos",
+    "power_lag_7",
+    "power_std_28",
+    "power_lag_3",
+    "power_max_7",
+    "power_lag_14",
+    "Global_reactive_power_lag_1",
+    "power_min_28",
+    "power_lag_2",
+    "Voltage_lag_1",
+    "cluster_0"
+  ],
+  "parameters": {
+    "C": 99.06273994707962,
+    "dual": "auto",
+    "epsilon": 0.006825733043655191,
+    "fit_intercept": true,
+    "intercept_scaling": 1.0,
+    "loss": "epsilon_insensitive",
+    "max_iter": 4000,
+    "random_state": 99,
+    "tol": 0.001,
+    "verbose": 0
+  },
+  "elapsed_seconds": 9.203579166991403,
+  "prediction_parity_verified": true
+}
