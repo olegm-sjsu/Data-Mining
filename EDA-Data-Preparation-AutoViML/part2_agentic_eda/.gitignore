@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+local_exchange/
+data/
+pipeline_reports/
+logs/
+*.log
+*.pt
+*.pth
+*.bin
+*.gguf
+*.safetensors
+.DS_Store

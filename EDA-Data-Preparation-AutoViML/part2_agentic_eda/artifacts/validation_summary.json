@@ -1,0 +1,120 @@
+{
+  "source_verification": {
+    "dataset_name": "New York City Airbnb Open Data (2019)",
+    "source_page": "https://www.kaggle.com/datasets/dgomonov/new-york-city-airbnb-open-data",
+    "download_url": "https://www.kaggle.com/api/v1/datasets/download/dgomonov/new-york-city-airbnb-open-data",
+    "archive_relative_to_assignment_root": "data/raw/airbnb.zip",
+    "archive_provenance": "reused_part1_archive",
+    "archive_member": "AB_NYC_2019.csv",
+    "expected_sha256": "b81bc9808ceaad9a95c8d05501f2a62dcc7d576d412489abc651edd5fa8945ee",
+    "verified_sha256": "b81bc9808ceaad9a95c8d05501f2a62dcc7d576d412489abc651edd5fa8945ee",
+    "sha256_match": true,
+    "rows": 48895,
+    "columns": 16,
+    "column_names": [
+      "id",
+      "name",
+      "host_id",
+      "host_name",
+      "neighbourhood_group",
+      "neighbourhood",
+      "latitude",
+      "longitude",
+      "room_type",
+      "price",
+      "minimum_nights",
+      "number_of_reviews",
+      "last_review",
+      "reviews_per_month",
+      "calculated_host_listings_count",
+      "availability_365"
+    ]
+  },
+  "outlier_summary": {
+    "total_rows": 48895,
+    "exact_duplicate_rows": 0,
+    "duplicate_ids": 0,
+    "unique_hosts": 37457,
+    "price_eq_0_count": 11,
+    "price_eq_0_pct": 0.0225,
+    "price_gt_500_count": 1044,
+    "price_gt_500_pct": 2.1352,
+    "price_ge_1000_count": 298,
+    "price_ge_1000_pct": 0.6095,
+    "price_eq_10000_count": 3,
+    "minimum_nights_gt_30_count": 747,
+    "minimum_nights_gt_30_pct": 1.5278,
+    "minimum_nights_gt_365_count": 14,
+    "availability_eq_0_count": 17533,
+    "availability_eq_0_pct": 35.8585,
+    "availability_eq_365_count": 1295,
+    "availability_eq_365_pct": 2.6485,
+    "single_listing_rows": 32303,
+    "single_listing_rows_pct": 66.0661,
+    "multi_host_ge_10_rows": 3177,
+    "multi_host_ge_10_pct": 6.4976,
+    "top_5_hosts": [
+      {
+        "host_id": 219517861,
+        "host_name": "Sonder (NYC)",
+        "listing_count": 327,
+        "reported_calc_count": 327,
+        "median_price": 228.0,
+        "primary_borough": "Manhattan"
+      },
+      {
+        "host_id": 107434423,
+        "host_name": "Blueground",
+        "listing_count": 232,
+        "reported_calc_count": 232,
+        "median_price": 302.5,
+        "primary_borough": "Manhattan"
+      },
+      {
+        "host_id": 30283594,
+        "host_name": "Kara",
+        "listing_count": 121,
+        "reported_calc_count": 121,
+        "median_price": 239.0,
+        "primary_borough": "Manhattan"
+      },
+      {
+        "host_id": 137358866,
+        "host_name": "Kazuya",
+        "listing_count": 103,
+        "reported_calc_count": 103,
+        "median_price": 41.0,
+        "primary_borough": "Queens"
+      },
+      {
+        "host_id": 16098958,
+        "host_name": "Jeremy & Laura",
+        "listing_count": 96,
+        "reported_calc_count": 96,
+        "median_price": 180.0,
+        "primary_borough": "Manhattan"
+      }
+    ]
+  },
+  "structural_missingness_proof": {
+    "n_rows": 48895,
+    "last_review_missing_count": 10052,
+    "reviews_per_month_missing_count": 10052,
+    "zero_reviews_count": 10052,
+    "exact_last_review_eq_reviews_per_month_missing": true,
+    "exact_last_review_missing_eq_zero_reviews": true,
+    "exact_reviews_per_month_missing_eq_zero_reviews": true,
+    "discrepancy_row_count": 0,
+    "name_missing_count": 16,
+    "host_name_missing_count": 21,
+    "both_name_and_host_name_missing_count": 0,
+    "last_review_date_min": "2011-03-28",
+    "last_review_date_max": "2019-07-08"
+  },
+  "claim_verification_statuses": {
+    "VERIFIED": 6,
+    "VERIFIED_ROUNDING_NOTE": 1,
+    "CORRECTED_DURING_VALIDATION": 1,
+    "FRAMEWORK_LIMITATION_DOCUMENTED": 1
+  }
+}

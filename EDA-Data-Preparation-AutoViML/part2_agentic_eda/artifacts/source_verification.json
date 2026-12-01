@@ -1,0 +1,31 @@
+{
+  "dataset_name": "New York City Airbnb Open Data (2019)",
+  "source_page": "https://www.kaggle.com/datasets/dgomonov/new-york-city-airbnb-open-data",
+  "download_url": "https://www.kaggle.com/api/v1/datasets/download/dgomonov/new-york-city-airbnb-open-data",
+  "archive_relative_to_assignment_root": "data/raw/airbnb.zip",
+  "archive_provenance": "reused_part1_archive",
+  "archive_member": "AB_NYC_2019.csv",
+  "expected_sha256": "b81bc9808ceaad9a95c8d05501f2a62dcc7d576d412489abc651edd5fa8945ee",
+  "verified_sha256": "b81bc9808ceaad9a95c8d05501f2a62dcc7d576d412489abc651edd5fa8945ee",
+  "sha256_match": true,
+  "rows": 48895,
+  "columns": 16,
+  "column_names": [
+    "id",
+    "name",
+    "host_id",
+    "host_name",
+    "neighbourhood_group",
+    "neighbourhood",
+    "latitude",
+    "longitude",
+    "room_type",
+    "price",
+    "minimum_nights",
+    "number_of_reviews",
+    "last_review",
+    "reviews_per_month",
+    "calculated_host_listings_count",
+    "availability_365"
+  ]
+}

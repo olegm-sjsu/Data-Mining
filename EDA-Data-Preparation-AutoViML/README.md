@@ -1,5 +1,7 @@
 # Part 1 — EDA, data preparation, and AutoViML
 
+**Part 2:** [Agentic exploratory data analysis with AI Data Science Team](part2_agentic_eda/README.md), including the executed notebook, recorded agent tool calls, interactive chart, and independent validation.
+
 Two original, executed Jupyter notebooks for the tabular and time-series assignment. The notebooks combine automated descriptive audits with manual charts, measured observations, documented preprocessing decisions, clustering, anomaly removal, feature selection, and actual AutoViML training.
 
 **Submission directory:** https://github.com/olegm-sjsu/Data-Mining/tree/main/EDA-Data-Preparation-AutoViML
