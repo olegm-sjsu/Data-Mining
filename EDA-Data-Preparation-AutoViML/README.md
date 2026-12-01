@@ -6,6 +6,8 @@ Two original, executed Jupyter notebooks for the tabular and time-series assignm
 
 **Submission directory:** https://github.com/olegm-sjsu/Data-Mining/tree/main/EDA-Data-Preparation-AutoViML
 
+**Recording scripts:** [Part 1 — ten-minute walkthrough](VIDEO_SCRIPT_PART1.md) · [Part 2 — ten-minute walkthrough](part2_agentic_eda/VIDEO_SCRIPT.md). Each includes read-aloud narration, timed screen actions, code excerpts, and demo commands. YouTube links can be added here after recording and uploading both videos.
+
 | Analysis | Executed notebook | Human-readable export |
 |---|---|---|
 | NYC Airbnb 2019: advertised nightly-price regression | [01_airbnb_tabular.ipynb](notebooks/01_airbnb_tabular.ipynb) | [HTML](artifacts/01_airbnb_tabular.html) |

@@ -2,6 +2,8 @@
 
 An original, executed agentic exploratory data analysis (EDA) of the full **NYC Airbnb Open Data (2019)** dataset (`AB_NYC_2019.csv`, 48,895 rows × 16 columns) using the official [`business-science/ai-data-science-team`](https://github.com/business-science/ai-data-science-team) package (`v0.0.0.9017`), paired with independent pandas/matplotlib validation and automated numerical claim verification.
 
+**Recording:** [Ten-minute video script](VIDEO_SCRIPT.md) with read-aloud narration, screen cues, and demo commands.
+
 | Deliverable | Path | Description |
 | --- | --- | --- |
 | Executed notebook | [01_airbnb_agentic_eda.ipynb](notebooks/01_airbnb_agentic_eda.ipynb) | End-to-end executed analysis with original prompts, tool traces, embedded plots, independent checks, and claim audit |
