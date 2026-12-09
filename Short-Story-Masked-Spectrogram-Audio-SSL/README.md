@@ -2,6 +2,8 @@
 
 **SJSU CMPE 255 (Data Mining) — Research Short Story**
 
+**YouTube Walkthrough:** [https://youtu.be/UaM5GFgyTiI](https://youtu.be/UaM5GFgyTiI)
+
 A multi-survey deep dive and architectural synthesis centered on Yadav, Theodoridis, and Tan (2025), *"An overview of neural architectures for self-supervised audio representation learning from masked spectrograms"* ([arXiv:2509.18691](https://arxiv.org/abs/2509.18691)), enriched with broader audio self-supervised learning and foundation model surveys (Liu et al., 2022; Ericsson et al., 2022; Triantafyllopoulos et al., 2025; Su et al., 2025; Mousavi et al., 2025).
 
 ---
@@ -10,6 +12,7 @@ A multi-survey deep dive and architectural synthesis centered on Yadav, Theodori
 
 | Resource | Link |
 | :--- | :--- |
+| **Video Walkthrough** | [https://youtu.be/UaM5GFgyTiI](https://youtu.be/UaM5GFgyTiI) |
 | **Primary Paper** | [arXiv:2509.18691 — Yadav, Theodoridis & Tan (2025)](https://arxiv.org/abs/2509.18691) ([Local PDF](research-paper/2509.18691v1.pdf)) |
 | **Medium Article** | [Draft & Full Text (Markdown)](medium-article/medium_article.md) · [Word Doc](medium-article/medium_article.docx) *(publish link to be added after Medium publish)* |
 | **Slide Deck** | [PowerPoint (.pptx)](slides/audio_ssl_short_story.pptx) · [PDF Deck (.pdf)](slides/audio_ssl_short_story.pdf) · [Interactive HTML](slides/audio_ssl_short_story.html) *(SlideShare link to be added after upload)* |
